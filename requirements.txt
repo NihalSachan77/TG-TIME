@@ -1,1 +1,1 @@
-pip install pyrogram tgcrypto tzdata
+pyrogram tgcrypto tzdata
